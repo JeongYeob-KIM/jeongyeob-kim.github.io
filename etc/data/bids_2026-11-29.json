@@ -1,12 +1,41 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T02:23:47.152357+09:00",
+  "generated_at": "2026-11-29T11:55:07.651858+09:00",
   "summary": {
-    "total_reviewed": 0,
+    "total_reviewed": 14,
     "fit": 0,
-    "review": 0,
-    "excluded": 0
+    "review": 2,
+    "excluded": 12
   },
   "fit": [],
-  "review": []
+  "review": [
+    {
+      "no": "R26BK01863711",
+      "title": "2026년 첨단제작 집중지원(2차) 영화 ‘살생부’후반작업 CG 용역",
+      "org": "주식회사 영화사채움",
+      "deadline": "20261210",
+      "amount": 500000000,
+      "amount_label": "5억원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863711&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01863768",
+      "title": "방치폐기물 행정대집행 용역(폐기물처리)",
+      "org": "충청남도 당진시",
+      "deadline": "20261207",
+      "amount": 129909091,
+      "amount_label": "1억 2,990만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863768&bidPbancOrd=000",
+      "status": "review"
+    }
+  ]
 }
