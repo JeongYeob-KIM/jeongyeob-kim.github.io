@@ -1,84 +1,12 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T20:15:31.529411+09:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T02:27:19.231813+09:00",
   "summary": {
-    "total_reviewed": 19,
-    "fit": 1,
-    "review": 4,
-    "excluded": 14
+    "total_reviewed": 0,
+    "fit": 0,
+    "review": 0,
+    "excluded": 0
   },
-  "fit": [
-    {
-      "no": "R26BK01863809",
-      "title": "대한민국 지방시대 엑스포 혁신도시 홍보부스 설치 용역(수의시담)",
-      "org": "제주특별자치도",
-      "deadline": "20261130",
-      "amount": 9090909,
-      "amount_label": "909만원",
-      "urgent": true,
-      "tags": [
-        "소식지·홍보물"
-      ],
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863809&bidPbancOrd=000",
-      "status": "fit"
-    }
-  ],
-  "review": [
-    {
-      "no": "R26BK01863711",
-      "title": "2026년 첨단제작 집중지원(2차) 영화 ‘살생부’후반작업 CG 용역",
-      "org": "주식회사 영화사채움",
-      "deadline": "20261210",
-      "amount": 500000000,
-      "amount_label": "5억원",
-      "urgent": false,
-      "tags": [
-        "기타"
-      ],
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863711&bidPbancOrd=000",
-      "status": "review"
-    },
-    {
-      "no": "R26BK01863768",
-      "title": "방치폐기물 행정대집행 용역(폐기물처리)",
-      "org": "충청남도 당진시",
-      "deadline": "20261207",
-      "amount": 129909091,
-      "amount_label": "1억 2,990만원",
-      "urgent": false,
-      "tags": [
-        "기타"
-      ],
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863768&bidPbancOrd=000",
-      "status": "review"
-    },
-    {
-      "no": "R26BK01863920",
-      "title": "2026년 소공인 지원사업(스마트/클린) 우수사례 발굴 및 사례집 제작 용역",
-      "org": "(사)국제경영원",
-      "deadline": "",
-      "amount": 74363636,
-      "amount_label": "7,436만원",
-      "urgent": false,
-      "tags": [
-        "기타"
-      ],
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863920&bidPbancOrd=000",
-      "status": "review"
-    },
-    {
-      "no": "R26BK01863926",
-      "title": "경북·구미첨단방위산업진흥센터 전기안전관리자 상주대행 용역",
-      "org": "국방기술진흥연구소",
-      "deadline": "20261203",
-      "amount": 78027273,
-      "amount_label": "7,802만원",
-      "urgent": true,
-      "tags": [
-        "기타"
-      ],
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863926&bidPbancOrd=000",
-      "status": "review"
-    }
-  ]
+  "fit": [],
+  "review": []
 }
