@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T02:45:03.169203+09:00",
+  "summary": {
+    "total_reviewed": 2,
+    "fit": 0,
+    "review": 2,
+    "excluded": 0
+  },
+  "fit": [],
+  "review": [
+    {
+      "no": "R26BK01881871",
+      "title": "(긴급)2027년 창원소방본부 찾아가는 상담실 운영(창원소방본부)",
+      "org": "경상남도 창원시 창원소방본부",
+      "deadline": "20261216",
+      "amount": 207312727,
+      "amount_label": "2억 731만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881871&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01880539",
+      "title": "탄천센터 수질TMS 유지관리 용역",
+      "org": "서울물재생시설공단",
+      "deadline": "20261216",
+      "amount": 139240909,
+      "amount_label": "1억 3,924만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880539&bidPbancOrd=000",
+      "status": "review"
+    }
+  ]
+}
