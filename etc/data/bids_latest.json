@@ -1,55 +1,12 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T20:21:06.462133+09:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T02:47:26.215982+09:00",
   "summary": {
-    "total_reviewed": 12,
+    "total_reviewed": 0,
     "fit": 0,
-    "review": 3,
-    "excluded": 9
+    "review": 0,
+    "excluded": 0
   },
   "fit": [],
-  "review": [
-    {
-      "no": "R26BK01881871",
-      "title": "(긴급)2027년 창원소방본부 찾아가는 상담실 운영(창원소방본부)",
-      "org": "경상남도 창원시 창원소방본부",
-      "deadline": "20261216",
-      "amount": 207312727,
-      "amount_label": "2억 731만원",
-      "urgent": false,
-      "tags": [
-        "기타"
-      ],
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881871&bidPbancOrd=000",
-      "status": "review"
-    },
-    {
-      "no": "R26BK01880539",
-      "title": "탄천센터 수질TMS 유지관리 용역",
-      "org": "서울물재생시설공단",
-      "deadline": "20261216",
-      "amount": 139240909,
-      "amount_label": "1억 3,924만원",
-      "urgent": false,
-      "tags": [
-        "기타"
-      ],
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880539&bidPbancOrd=000",
-      "status": "review"
-    },
-    {
-      "no": "R26BK01881921",
-      "title": "2026 제3종 교량 신리교 외 1개소 정밀안전진단 용역 수의(2인 이상) 견적제출 안내공고",
-      "org": "충청남도 예산군",
-      "deadline": "20261211",
-      "amount": 56109091,
-      "amount_label": "5,610만원",
-      "urgent": false,
-      "tags": [
-        "기타"
-      ],
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881921&bidPbancOrd=000",
-      "status": "review"
-    }
-  ]
+  "review": []
 }
