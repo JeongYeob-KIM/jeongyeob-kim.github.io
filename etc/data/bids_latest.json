@@ -1,11 +1,11 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T02:45:03.169203+09:00",
+  "generated_at": "2026-12-05T12:29:00.208254+09:00",
   "summary": {
-    "total_reviewed": 2,
+    "total_reviewed": 9,
     "fit": 0,
-    "review": 2,
-    "excluded": 0
+    "review": 3,
+    "excluded": 6
   },
   "fit": [],
   "review": [
@@ -35,6 +35,20 @@
         "기타"
       ],
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880539&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01881921",
+      "title": "2026 제3종 교량 신리교 외 1개소 정밀안전진단 용역 수의(2인 이상) 견적제출 안내공고",
+      "org": "충청남도 예산군",
+      "deadline": "20261211",
+      "amount": 56109091,
+      "amount_label": "5,610만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881921&bidPbancOrd=000",
       "status": "review"
     }
   ]
