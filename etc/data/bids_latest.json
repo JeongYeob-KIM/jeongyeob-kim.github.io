@@ -1,11 +1,11 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T12:06:05.328777+09:00",
+  "generated_at": "2026-12-06T20:12:21.752881+09:00",
   "summary": {
-    "total_reviewed": 2,
+    "total_reviewed": 12,
     "fit": 0,
-    "review": 1,
-    "excluded": 1
+    "review": 8,
+    "excluded": 4
   },
   "fit": [],
   "review": [
@@ -21,6 +21,104 @@
         "기타"
       ],
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882235&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01882336",
+      "title": "2027년 연화장 사업장폐기물 위탁 처리 용역 ",
+      "org": "수원도시공사",
+      "deadline": "20261211",
+      "amount": 31818182,
+      "amount_label": "3,181만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882336&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01882341",
+      "title": "2027년 연화장 음식물폐기물 위탁 처리 용역 ",
+      "org": "수원도시공사",
+      "deadline": "20261211",
+      "amount": 42727273,
+      "amount_label": "4,272만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882341&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01872342",
+      "title": "2027년 단원구 불법투기 발생 폐기물 처리용역",
+      "org": "경기도 안산시 단원구",
+      "deadline": "20261215",
+      "amount": 325006000,
+      "amount_label": "3억 2,500만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872342&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01876833",
+      "title": "2027년 충청남도 대기환경측정소 위탁관리 용역",
+      "org": "충청남도",
+      "deadline": "20261209",
+      "amount": 771875455,
+      "amount_label": "7억 7,187만원",
+      "urgent": true,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876833&bidPbancOrd=001",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01878942",
+      "title": "(취소공고)2027년 대구광역시 산격청사 전기안전관리 대행 용역",
+      "org": "대구광역시",
+      "deadline": "20261210",
+      "amount": 44381818,
+      "amount_label": "4,438만원",
+      "urgent": true,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878942&bidPbancOrd=001",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01882493",
+      "title": "[대구보훈병원]2027년 치과보철물 외주가공 용역",
+      "org": "한국보훈복지의료공단 대구보훈병원",
+      "deadline": "20261215",
+      "amount": 266573000,
+      "amount_label": "2억 6,657만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882493&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01882497",
+      "title": "포항제철고등학교 2027학년도 2학년 체험학습(수학여행) 위탁용역",
+      "org": "경상북도교육청 포항제철고등학교",
+      "deadline": "20261217",
+      "amount": 432120682,
+      "amount_label": "4억 3,212만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882497&bidPbancOrd=000",
       "status": "review"
     }
   ]
