@@ -1,12 +1,126 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T03:52:56.317263+09:00",
+  "generated_at": "2026-12-12T11:12:38.340689+09:00",
   "summary": {
-    "total_reviewed": 0,
-    "fit": 0,
-    "review": 0,
-    "excluded": 0
+    "total_reviewed": 17,
+    "fit": 2,
+    "review": 6,
+    "excluded": 9
   },
-  "fit": [],
-  "review": []
+  "fit": [
+    {
+      "no": "R26BK01899981",
+      "title": "2027년 뉴스저작물 이용 및 언론보도 스크랩 대행",
+      "org": "경상북도 소방본부",
+      "deadline": "20261217",
+      "amount": 26636364,
+      "amount_label": "2,663만원",
+      "urgent": false,
+      "tags": [
+        "미디어·PR"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899981&bidPbancOrd=000",
+      "status": "fit"
+    },
+    {
+      "no": "R26BK01899997",
+      "title": "2026년 심사관 신기술교육 지원사업",
+      "org": "지식재산처 국제지식재산연수원",
+      "deadline": "20261223",
+      "amount": 127272727,
+      "amount_label": "1억 2,727만원",
+      "urgent": false,
+      "tags": [
+        "교육·문화"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899997&bidPbancOrd=000",
+      "status": "fit"
+    }
+  ],
+  "review": [
+    {
+      "no": "R26BK01899956",
+      "title": "2027년 사회복지법인 승희재단 한마음노인건강센터 위탁급식 운영 용역 (긴급)",
+      "org": "한마음노인건강센터",
+      "deadline": "20261223",
+      "amount": 422215909,
+      "amount_label": "4억 2,221만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899956&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01899626",
+      "title": "2027년~2028년 고양가와지볍씨박물관 관리용역",
+      "org": "경기도 고양시",
+      "deadline": "20261218",
+      "amount": 115454545,
+      "amount_label": "1억 1,545만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899626&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01899249",
+      "title": "2027년 DMZ 평화의 길 쉼터 운영관리 용역",
+      "org": "경기도 고양시",
+      "deadline": "20261218",
+      "amount": 108698182,
+      "amount_label": "1억 869만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899249&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01899969",
+      "title": "27년 북부도로사업소 승강기 유지관리용역",
+      "org": "서울특별시 도로사업소 북부도로사업소",
+      "deadline": "20261214",
+      "amount": 12096000,
+      "amount_label": "1,209만원",
+      "urgent": true,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899969&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01899973",
+      "title": "2027년 터널 및 지하차도 소화기 점검 용역",
+      "org": "서울특별시 도로사업소 북부도로사업소",
+      "deadline": "20261214",
+      "amount": 14181818,
+      "amount_label": "1,418만원",
+      "urgent": true,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899973&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01899976",
+      "title": "2027년 북악·구기터널 미세먼지 측정기 유지관리 용역",
+      "org": "서울특별시 도로사업소 북부도로사업소",
+      "deadline": "20261214",
+      "amount": 19990000,
+      "amount_label": "1,999만원",
+      "urgent": true,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899976&bidPbancOrd=000",
+      "status": "review"
+    }
+  ]
 }
