@@ -1,10 +1,10 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T17:47:45.755397+09:00",
+  "generated_at": "2026-12-19T23:53:20.992717+09:00",
   "summary": {
-    "total_reviewed": 18,
+    "total_reviewed": 20,
     "fit": 1,
-    "review": 7,
+    "review": 9,
     "excluded": 10
   },
   "fit": [
@@ -78,6 +78,34 @@
         "기타"
       ],
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915635&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01915660",
+      "title": "2027년도 클라우드 웹메일 서비스 용역",
+      "org": "인천교통공사",
+      "deadline": "20261222",
+      "amount": 40000000,
+      "amount_label": "4,000만원",
+      "urgent": true,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915660&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01915676",
+      "title": "[수의시담]2027년 평생학습관 홈페이지 기능개선 및 유지관리 용역",
+      "org": "경기도 용인시",
+      "deadline": "20261221",
+      "amount": 50000000,
+      "amount_label": "5,000만원",
+      "urgent": true,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915676&bidPbancOrd=000",
       "status": "review"
     },
     {
