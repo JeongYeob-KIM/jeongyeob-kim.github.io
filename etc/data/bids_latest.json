@@ -1,12 +1,27 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T00:37:30.711935+09:00",
+  "generated_at": "2026-12-19T10:06:37.923820+09:00",
   "summary": {
-    "total_reviewed": 0,
-    "fit": 0,
+    "total_reviewed": 4,
+    "fit": 1,
     "review": 0,
-    "excluded": 0
+    "excluded": 3
   },
-  "fit": [],
+  "fit": [
+    {
+      "no": "R26BK01913359",
+      "title": "2026학년도 동계 제주 런케이션 「JEJU CONNECT」 현장교육 운영 용역",
+      "org": "한국외국어대학교 서울캠퍼스",
+      "deadline": "20261229",
+      "amount": 59090909,
+      "amount_label": "5,909만원",
+      "urgent": false,
+      "tags": [
+        "교육·문화"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913359&bidPbancOrd=001",
+      "status": "fit"
+    }
+  ],
   "review": []
 }
