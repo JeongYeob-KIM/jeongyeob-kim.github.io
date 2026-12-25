@@ -1,12 +1,41 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T01:10:27.846926+09:00",
+  "generated_at": "2026-12-25T11:18:18.344728+09:00",
   "summary": {
-    "total_reviewed": 1,
+    "total_reviewed": 6,
     "fit": 0,
-    "review": 0,
-    "excluded": 1
+    "review": 2,
+    "excluded": 4
   },
   "fit": [],
-  "review": []
+  "review": [
+    {
+      "no": "R26BK01924839",
+      "title": "LMS 기능개선 및  AI 챗봇·튜터 도입, 클라우드·라이선스 제공 용역",
+      "org": "중앙대학교 산학협력단",
+      "deadline": "20270104",
+      "amount": 27459091,
+      "amount_label": "2,745만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924839&bidPbancOrd=001",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01924838",
+      "title": "LMS 기능개선 및  AI 챗봇·튜터 도입, 클라우드·라이선스 제공 용역",
+      "org": "중앙대학교 산학협력단",
+      "deadline": "20270105",
+      "amount": 27459091,
+      "amount_label": "2,745만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924838&bidPbancOrd=000",
+      "status": "review"
+    }
+  ]
 }
