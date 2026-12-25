@@ -1,11 +1,11 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T11:18:18.344728+09:00",
+  "generated_at": "2026-12-25T18:42:06.480159+09:00",
   "summary": {
-    "total_reviewed": 6,
+    "total_reviewed": 15,
     "fit": 0,
-    "review": 2,
-    "excluded": 4
+    "review": 6,
+    "excluded": 9
   },
   "fit": [],
   "review": [
@@ -35,6 +35,62 @@
         "기타"
       ],
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924838&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01924865",
+      "title": "2027년도 부산도시철도운영서비스(주) 업무위탁 통합용역",
+      "org": "부산교통공사",
+      "deadline": "20261228",
+      "amount": 62565096000,
+      "amount_label": "625억 6,509만원",
+      "urgent": true,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924865&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01924879",
+      "title": "영산포자율상권  상인역량강화대학 및 여성상인공동체 활성화 용역 ",
+      "org": "영산포자율상권조합",
+      "deadline": "",
+      "amount": 82727273,
+      "amount_label": "8,272만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924879&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01924890",
+      "title": "나주영산포자율상권 로컬관광거점조성 용역 ",
+      "org": "영산포자율상권조합",
+      "deadline": "",
+      "amount": 181818182,
+      "amount_label": "1억 8,181만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924890&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01924892",
+      "title": "영산포자율상권  리뉴얼영산포  용역 ",
+      "org": "영산포자율상권조합",
+      "deadline": "",
+      "amount": 109090909,
+      "amount_label": "1억 909만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924892&bidPbancOrd=000",
       "status": "review"
     }
   ]
