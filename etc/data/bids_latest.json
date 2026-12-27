@@ -1,13 +1,29 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T10:18:18.054870+09:00",
+  "generated_at": "2026-12-27T18:40:10.214452+09:00",
   "summary": {
-    "total_reviewed": 2,
-    "fit": 0,
-    "review": 1,
-    "excluded": 1
+    "total_reviewed": 16,
+    "fit": 1,
+    "review": 9,
+    "excluded": 6
   },
-  "fit": [],
+  "fit": [
+    {
+      "no": "R26BK01924739",
+      "title": "2027 평창 스노보드 알파인 세계주니어선수권 행사운영 및 홍보 용역",
+      "org": "사단법인 대한스키협회",
+      "deadline": "20270107",
+      "amount": 69145455,
+      "amount_label": "6,914만원",
+      "urgent": false,
+      "tags": [
+        "소식지·홍보물",
+        "행사·포럼"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924739&bidPbancOrd=000",
+      "status": "fit"
+    }
+  ],
   "review": [
     {
       "no": "R26BK01924779",
@@ -21,6 +37,118 @@
         "기타"
       ],
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924779&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01925066",
+      "title": "2027년 장성소방서 구내식당 조리인력 용역",
+      "org": "전남광주통합특별시 장성소방서",
+      "deadline": "20261231",
+      "amount": 54434545,
+      "amount_label": "5,443만원",
+      "urgent": true,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925066&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01923963",
+      "title": "2027년 디지털 지식샘터 운영 및 유지관리",
+      "org": "조달청 대구지방조달청",
+      "deadline": "20270115",
+      "amount": 1353636364,
+      "amount_label": "13억 5,363만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923963&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01924269",
+      "title": "2027 평창 스노보드 알파인 세계주니어선수권 중계방송 제작 용역",
+      "org": "사단법인 대한스키협회",
+      "deadline": "20270107",
+      "amount": 90909091,
+      "amount_label": "9,090만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924269&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01924731",
+      "title": "2027 평창 스노보드 알파인 세계주니어선수권 평창페스티벌 운영 대행 용역",
+      "org": "사단법인 대한스키협회",
+      "deadline": "20270107",
+      "amount": 62727273,
+      "amount_label": "6,272만원",
+      "urgent": false,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924731&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01925205",
+      "title": "2027년 태백산국립공원 제설 용역",
+      "org": "국립공원공단 태백산국립공원사무소",
+      "deadline": "20261228",
+      "amount": 22963636,
+      "amount_label": "2,296만원",
+      "urgent": true,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925205&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01925215",
+      "title": "2027년 광교호수공원 청결관리용역",
+      "org": "경기도 수원시",
+      "deadline": "20261228",
+      "amount": 1220727273,
+      "amount_label": "12억 2,072만원",
+      "urgent": true,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925215&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01925219",
+      "title": "2027년 울산광역시 자율주행버스 운영 용역(수의시담)",
+      "org": "울산광역시",
+      "deadline": "20261229",
+      "amount": 636363636,
+      "amount_label": "6억 3,636만원",
+      "urgent": true,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925219&bidPbancOrd=000",
+      "status": "review"
+    },
+    {
+      "no": "R26BK01920854",
+      "title": "쌍치 재해위험개선지구 정비사업 폐기물처리용역(전체분, 1차분)",
+      "org": "전북특별자치도 순창군",
+      "deadline": "20261229",
+      "amount": 1441790909,
+      "amount_label": "14억 4,179만원",
+      "urgent": true,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920854&bidPbancOrd=001",
       "status": "review"
     }
   ]
