@@ -1,12 +1,27 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T00:33:26.106078+09:00",
+  "generated_at": "2026-12-27T10:18:18.054870+09:00",
   "summary": {
-    "total_reviewed": 0,
+    "total_reviewed": 2,
     "fit": 0,
-    "review": 0,
-    "excluded": 0
+    "review": 1,
+    "excluded": 1
   },
   "fit": [],
-  "review": []
+  "review": [
+    {
+      "no": "R26BK01924779",
+      "title": "(수의시담) 울산광역시 시내버스 공영제 도입 타당성 검토 연구용역",
+      "org": "울산광역시",
+      "deadline": "20261228",
+      "amount": 454545455,
+      "amount_label": "4억 5,454만원",
+      "urgent": true,
+      "tags": [
+        "기타"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924779&bidPbancOrd=000",
+      "status": "review"
+    }
+  ]
 }
